@@ -9,6 +9,51 @@ I am completing an **MSc Biomedical Engineering with Digital Healthcare at Queen
 
 ---
 
+## 💡 What I'm Building
+
+```mermaid
+flowchart TD
+    A["🚀 Current Projects"]
+
+    A --> B["🔬 Research & Robotics"]
+    A --> C["🧠 Machine Learning & AI"]
+    A --> D["💻 Product Engineering"]
+    A --> E["⚙️ Systems Engineering"]
+
+    B --> B1["Bio-inspired Robotics"]
+    B --> B2["CPG & ESN Controllers"]
+    B --> B3["MuJoCo Simulation"]
+    B --> B4["Sensorimotor Feedback"]
+
+    C --> C1["Materials Discovery ML"]
+    C --> C2["Regression & Neural Networks"]
+    C --> C3["Model Evaluation"]
+    C --> C4["LLMs & RAG"]
+
+    D --> D1["CVIQ AI Platform"]
+    D --> D2["AI Career Intelligence"]
+    D --> D3["Backend & API Development"]
+    D --> D4["Product Integration"]
+
+    E --> E1["System Architecture"]
+    E --> E2["Cloud Infrastructure"]
+    E --> E3["Data Engineering"]
+    E --> E4["Testing & Deployment"]
+
+    classDef root fill:#7c3aed,stroke:#a78bfa,color:#fff,stroke-width:2px
+    classDef research fill:#0f766e,stroke:#5eead4,color:#fff
+    classDef ml fill:#b45309,stroke:#fcd34d,color:#fff
+    classDef product fill:#1d4ed8,stroke:#93c5fd,color:#fff
+    classDef systems fill:#374151,stroke:#9ca3af,color:#fff
+    class A root
+    class B,B1,B2,B3,B4 research
+    class C,C1,C2,C3,C4 ml
+    class D,D1,D2,D3,D4 product
+    class E,E1,E2,E3,E4 systems
+```
+
+---
+
 ## 🧠 Machine Learning & AI
 
 My work spans applied machine learning, deep learning and the engineering of AI-enabled products.
