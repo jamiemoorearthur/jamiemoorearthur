@@ -1,7 +1,7 @@
 # Jamie Moore-Arthur
 ### Biomedical Engineering MSc | Machine Learning & AI | Systems Engineering
 
-I work at the intersection of **machine learning, intelligent systems and engineering**—building data-driven products, designing computational workflows and investigating how complex systems perceive, learn and adapt.
+I work at the intersection of **machine learning, intelligent systems and engineering** building data-driven products, designing computational workflows and investigating how complex systems perceive, learn and adapt.
 
 I am completing an **MSc Biomedical Engineering with Digital Healthcare at Queen Mary University of London (QMUL)**, with a focus on AI and machine learning. Alongside my studies, I am co-founder and Product Engineer at **CVIQ AI**, an AI-powered career platform for UK students and graduates.
 
@@ -39,21 +39,6 @@ I approach software and AI as engineered systems: defining requirements, structu
 This systems perspective is informed by my engineering background in biomechanics and my current work across robotics, AI and software products.
 
 ---
-
-## 💼 Experience
-
-**Co-founder & Product Engineer — CVIQ AI**
-- Building an AI-powered career platform for UK students and graduates.
-- Working across product engineering, AI integration, backend development, data workflows and platform reliability.
-- Developing CV analysis, recruiter-style feedback and ATS-oriented guidance.
-
-**Data Engineering Intern — Wevolv Inc.**
-- Worked on PostgreSQL data architecture, schema design and data processing workflows.
-- Integrated API-driven analytics data into PostgreSQL to support product reporting.
-- Contributed to data visibility, processing efficiency and privacy-aware handling of records.
-
----
-
 ## 🎓 Education & Research
 
 **MSc Biomedical Engineering with Digital Healthcare — Queen Mary University of London**  
