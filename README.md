@@ -3,7 +3,7 @@
 
 I work at the intersection of **machine learning, intelligent systems and engineering** building data-driven products, designing computational workflows and investigating how complex systems perceive, learn and adapt.
 
-I am completing an **MSc Biomedical Engineering with Digital Healthcare at Queen Mary University of London (QMUL)**, with a focus on AI and machine learning. Alongside my studies, I am co-founder and Product Engineer at **CVIQ AI**, an AI-powered career platform for UK students and graduates.
+I am completing an **MSc Biomedical Engineering with Digital Healthcare at Queen Mary University of London (QMUL)**, with a focus on AI and machine learning. Alongside my studies, I am co-founder and Systems Engineer at **CVIQ AI**, an AI-powered career platform for UK students and graduates.
 
 [LinkedIn](https://www.linkedin.com/in/jamiemoorearthur/) · [Portfolio](https://jamie-moore-arthur.base44.app) · [GitHub Projects](https://github.com/jamiemoorearthur)
 
